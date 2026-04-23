@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "785119067518",
+    "project_id": "bell-app-356d5",
+    "storage_bucket": "bell-app-356d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785119067518:android:bd63e615c86aeb0999072f",
+        "android_client_info": {
+          "package_name": "com.example.bell_receiver_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAN1LxCdEa2ehous8UITTjBQlIUoxQs36M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
